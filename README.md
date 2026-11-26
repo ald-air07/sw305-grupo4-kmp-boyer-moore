@@ -11,12 +11,12 @@ Implementación en C++17 de los algoritmos **Knuth-Morris-Pratt** y **Boyer-Moor
 
 | Apellidos y nombres | Código |
 |---|---|
-| Canchanya Ramos, Jose Luis | _por completar_ |
+| Canchanya Ramos, Jose Luis | _20254092I_ |
 | Monje Maron, Alan Josue | _por completar_ |
-| Piñas Camarena, Aldair Smir | _por completar_ |
-| Quispe Ccente, Marko Jaren | _por completar_ |
+| Piñas Camarena, Aldair Smir | _20252009G_ |
+| Quispe Ccente, Marko Jaren | _20252081J_ |
 | Santiago Ayala, Luis Angel | _por completar_ |
-| Vela Rosales, Mauricio Gonzalo | _por completar_ |
+| Vela Rosales, Mauricio Gonzalo | _20252089K_ |
 
 ## Estructura
 
