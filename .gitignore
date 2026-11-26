@@ -1,0 +1,12 @@
+build/
+build-asan/
+cmake-build-*/
+*.o
+*.out
+.vscode/
+.idea/
+__pycache__/
+.venv/
+results/*.csv
+!results/.gitkeep
+.DS_Store

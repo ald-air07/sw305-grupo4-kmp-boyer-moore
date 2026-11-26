@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar
+        run: make all
+      - name: Pruebas de corrección
+        run: make test
+      - name: Pruebas con AddressSanitizer / UBSan
+        run: make sanitize
+      - name: Benchmark corto (humo)
+        run: ./build/bench --n 20000 --reps 1 --galil --out /tmp/bench.csv
