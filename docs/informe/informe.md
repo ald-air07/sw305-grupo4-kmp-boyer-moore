@@ -56,7 +56,7 @@ _Ver la tabla de complejidad del README; agregar la notación O, Ω y Θ por cas
 - **Arquitectura:** una biblioteca `strmatch` (`include/` + `src/`) independiente de las aplicaciones (`apps/`), las pruebas (`tests/`) y el benchmark (`bench/`).
 - **Memoria:** todas las tablas (`LPS`, `good_suffix`) son `std::vector` y `last` es un `std::array<ptrdiff_t, 256>`. Se usa RAII, sin `new`/`delete` manuales. El texto se recorre con `std::string_view`, sin copias. `make sanitize` lo verifica con AddressSanitizer y UBSan.
 - **Instrumentación:** cada algoritmo es una plantilla `template<bool Count>`. La versión que se cronometra no paga el costo de contar comparaciones.
-- **Repositorio:** _enlace a GitHub_
+- **Repositorio:** https://github.com/ald-air07/sw305-grupo4-kmp-boyer-moore
 
 ## 5. Resultados experimentales y discusión
 
